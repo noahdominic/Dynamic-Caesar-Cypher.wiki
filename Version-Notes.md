@@ -1,5 +1,4 @@
-# v1.0
-* functioning encryption function added
-
-# v1.1
+### v1.0.0
+* functional encryption function added
+### v1.0.1
 * code cleanup
